@@ -7,6 +7,6 @@
     "icons": "bun scripts/export-icons.mjs"
   },
   "devDependencies": {
-    "@tabler/icons-react": "^3.51.0"
+    "@tabler/icons-react": "^3.53.0"
   }
 }
