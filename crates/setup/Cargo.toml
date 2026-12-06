@@ -35,7 +35,7 @@ libc = "0.2"
 
 [target.'cfg(windows)'.dependencies]
 # A subset of the features GPUI already builds, so they add no compile time.
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Globalization",
     "Win32_Security",
@@ -61,11 +61,11 @@ windows = { version = "0.62", features = [
     "Win32_UI_Shell_PropertiesSystem",
     "Win32_UI_WindowsAndMessaging",
 ] }
-windows-registry = "0.100"
+windows-registry = "0.101"
 # Not used here: the zip crate (bach-cli) asks for this feature of windows-sys, and a feature only one
 # of the two asks for would build bach-setup differently when both are built together, which
 # build-release.ps1 would then reject. Asking for it here keeps the two builds the same program.
-windows-sys = { version = "0.61", features = ["Win32_Security_Authorization"] }
+windows-sys = { version = "0.101", features = ["Win32_Security_Authorization"] }
 
 [target.'cfg(windows)'.build-dependencies]
 embed-resource = "3"
